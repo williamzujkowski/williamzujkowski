@@ -38,7 +38,7 @@ blocks:
       title: "WILLIAM'S TERMINAL"
       subtitle: "Security · Multi-Agent AI"
       weather:
-        location: "Harrisburg, PA"
+        location: "Washington, DC"
         units: imperial
 
   # 2. Neofetch — mobile persona card
@@ -49,7 +49,7 @@ blocks:
       os: "DadOS LTS (Linux + Coffee)"
       shell: "/bin/dad-jokes"
       role: "Security & Multi-Agent AI"
-      location: "PA · Basement Lab"
+      location: "DC Area · Basement Lab"
       languages: "TS, Python, Go, Rust"
       editor: "nvim (btw)"
       uptime: "20+ years"

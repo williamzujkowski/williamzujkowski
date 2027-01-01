@@ -42,7 +42,7 @@ cacheTTL: 21600  # 6 hours
 accessibility:
   describe: true
 
-accessibilityLabel: "William Zujkowski's GitHub profile terminal — security engineer, multi-agent AI builder (nexus-agents), basement-datacenter homelabber in southern PA, and dad-joke connoisseur. A playful animated terminal session that scrolls through: live weather, the persona card, a global install, a status board, live GitHub stats and languages, a little exercise animation, and a rotating dad joke. The theme rotates daily."
+accessibilityLabel: "William Zujkowski's GitHub profile terminal — security engineer, multi-agent AI builder (nexus-agents), basement-datacenter homelabber in the Washington, DC area, and dad-joke connoisseur. A playful animated terminal session that scrolls through: live weather, the persona card, a global install, a status board, live GitHub stats and languages, a little exercise animation, and a rotating dad joke. The theme rotates daily."
 
 blocks:
   # 1. MOTD with live weather — opens with a hello + a glanceable signal.
@@ -51,7 +51,7 @@ blocks:
       title: "WILLIAM'S DEV TERMINAL"
       subtitle: "Security • Multi-Agent AI • Homelab • Dad Jokes"
       weather:
-        location: "Harrisburg, PA"
+        location: "Washington, DC"
         units: imperial
 
   # 2. Neofetch — the persona identity card (centerpiece).
@@ -63,7 +63,7 @@ blocks:
       shell: "/bin/dad-jokes"
       editor: "nvim (btw)"
       role: "Security Engineer • Multi-Agent AI • Homelabber"
-      location: "southern PA — basement datacenter"
+      location: "Washington, DC area — basement datacenter"
       languages: "TypeScript, Python, Go, Rust"
       uptime: "20+ years (one continuous session)"
 

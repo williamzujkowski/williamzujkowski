@@ -46,7 +46,7 @@ npm run generate:mobile
 ## Blocks Used
 
 ### Desktop (`terminal.yml`, 10 blocks)
-- `motd` (live weather for Harrisburg, PA)
+- `motd` (live weather for Washington, DC)
 - `neofetch` (persona identity card)
 - `npm-install` (playful global install)
 - `build-badge` (live status indicators)

@@ -1,10 +1,10 @@
-# svg-terminal mobile profile config — William Zujkowski
+# svg-terminal mobile profile config — William Zujkowski (svg-terminal v1.5.0)
 # Compact 360px viewport tailored for mobile devices and narrow screens.
 # Features continuous SVG stroke borders (v1.3.1), shorter commands,
 # compact prompt, and curated blocks that convey William's core identity.
 # Refreshed every 6 hours alongside terminal.yml.
 
-theme: random  # Synchronized daily rotation with desktop across 25 OKLCH WCAG-AAA themes
+theme: random  # Synchronized daily rotation with desktop across 570 WCAG-AAA OKLCH themes (813 total)
 
 window:
   width: 360
@@ -72,19 +72,23 @@ blocks:
       username: williamzujkowski
       command: "gh stats"
 
-  # 5. GitHub languages with compact bar
+  # 5. GitHub languages with compact bar (byte-weighted across user + orgs)
   - block: github-languages
     config:
       username: williamzujkowski
+      orgs:
+        - nexus-substrate
+        - aegis-boot
+        - civic-source
       top: 5
       command: "gh lang"
       barWidth: 10
       fallback:
-        - { name: "TypeScript", percent: 42 }
-        - { name: "Python",     percent: 31 }
-        - { name: "Go",         percent: 14 }
-        - { name: "Rust",       percent: 9  }
-        - { name: "Shell",      percent: 4  }
+        - { name: "TypeScript", percent: 59 }
+        - { name: "Python",     percent: 22 }
+        - { name: "HTML",       percent: 7  }
+        - { name: "JavaScript", percent: 3  }
+        - { name: "Rust",       percent: 3  }
 
   # 6. Jumping jack — multi-line stick figure animation
   - block: jumping-jack

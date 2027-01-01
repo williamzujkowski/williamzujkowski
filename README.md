@@ -12,8 +12,8 @@
 </p>
 
 <p align="center">
-  <em>This terminal is <strong>alive</strong> — an interactive session refreshing every 6 hours with live weather, real-time GitHub stats, and rotating dad jokes across 25 WCAG-AAA OKLCH themes.
-  <br>Built with <a href="https://github.com/williamzujkowski/svg-terminal">svg-terminal</a> v1.4.0 (zero runtime dependencies, continuous vector stroke borders, retro gamer blocks, and responsive mobile layouts).
+  <em>This terminal is <strong>alive</strong> — an interactive session refreshing every 6 hours with live weather, real-time GitHub stats, and rotating dad jokes across 813 WCAG-AAA OKLCH themes (daily rotation across 570 ANSI-legible themes).
+  <br>Built with <a href="https://github.com/williamzujkowski/svg-terminal">svg-terminal</a> v1.5.0 (zero-script animated SVGs, continuous vector stroke borders, 52 audited blocks, and responsive mobile layouts).
   <br>🎮 <strong>Want to play?</strong> Step up to the <a href="https://williamzujkowski.github.io/arcade/"><strong>Terminal Arcade</strong></a> for turn-based RPG boss battles, Zork dungeon crawls, and 8-bit sound fx.</em>
 </p>
 
@@ -56,8 +56,8 @@ The rest of what I build lives below.
 - 🤖 **Multi-agent AI governance & orchestration** — [**nexus-agents**](https://github.com/nexus-substrate/nexus-agents) & [**kernloop**](https://github.com/williamzujkowski/kernloop): You can't prove the agent; prove the gate. Autonomic control plane with multi-model consensus voting (Claude, Gemini, Codex, OpenCode), hash-chained immutable audit trails, and closed-loop MAPE-K telemetry.
 - 🛡️ **Systems security & low-level trust** — [**aegis-boot**](https://github.com/aegis-boot/aegis-boot): Signed boot. Any ISO. Your keys. A signed UEFI Secure Boot rescue environment that lets operators pick any ISO from a USB stick and `kexec` into it without leaving the chain of trust; eBPF container-escape probes; mutation-tested CI gates (*Plant the Defect, Watch the Gate*).
 - 📜 **Civic technology & open law** — [**civic-source**](https://github.com/civic-source/us-code-tracker): The United States Code as Git-versioned Markdown. Tracking all 53,000+ sections across 54 Titles as immutable Git commits so anyone can run `git log`, `git blame`, and `git diff` on federal legislation.
-- 🔌 **Homelab & bare-metal engineering** — Bare-metal BOSH + Cloud Foundry on a Dell PowerEdge R910 (256 GB RAM, 48 threads, Incus) alongside an always-on 3x Raspberry Pi cluster + Merlin AI VM automated with Ansible. Yes, on purpose. Yes, $150/month in power.
-- 🎨 **Color science, typography & creative tooling** — [**svg-terminal**](https://github.com/williamzujkowski/svg-terminal) (declarative animated terminal SVGs for GitHub READMEs), [**oklch-terminal-themes**](https://github.com/williamzujkowski/oklch-terminal-themes) (742+ terminal color schemes in OKLCH with WCAG contrast metrics), and [**remarque**](https://github.com/williamzujkowski/remarque) (editorial typography design tokens).
+- 🔌 **Homelab & bare-metal engineering** — Always-on low-power cluster — 3x Raspberry Pi + Merlin AI host + 3x ZimaBoard nodes automated with Ansible — replacing a retired 500 W Dell PowerEdge R910.
+- 🎨 **Color science, typography & creative tooling** — [**svg-terminal**](https://github.com/williamzujkowski/svg-terminal) (declarative animated terminal SVGs for GitHub READMEs), [**oklch-terminal-themes**](https://github.com/williamzujkowski/oklch-terminal-themes) (908 terminal color schemes in OKLCH — 813 WCAG-AAA — with contrast metrics), and [**remarque**](https://github.com/williamzujkowski/remarque) (editorial typography design tokens).
 
 ---
 
@@ -69,8 +69,8 @@ The rest of what I build lives below.
 | [**nexus-agents**](https://github.com/nexus-substrate/nexus-agents) | Autonomic governance substrate for AI coding agents — multi-model consensus voting & audit | ![Stars](https://img.shields.io/github/stars/nexus-substrate/nexus-agents?style=flat&color=bd93f9) |
 | [**aegis-boot**](https://github.com/aegis-boot/aegis-boot) | Signed boot. Any ISO. Your keys. UEFI Secure Boot rescue kexec-ing any ISO without breaking trust | ![Stars](https://img.shields.io/github/stars/aegis-boot/aegis-boot?style=flat&color=bd93f9) |
 | [**civic-source**](https://github.com/civic-source/us-code-tracker) | The United States Code as Git-versioned Markdown — `git log`, `git blame`, and `git diff` on federal law | ![Stars](https://img.shields.io/github/stars/civic-source/us-code-tracker?style=flat&color=bd93f9) |
-| [**svg-terminal**](https://github.com/williamzujkowski/svg-terminal) | Generates *↑ that live terminal ↑* — 48 blocks, responsive 360px mobile, continuous vector borders | ![Stars](https://img.shields.io/github/stars/williamzujkowski/svg-terminal?style=flat&color=bd93f9) |
-| [**oklch-terminal-themes**](https://github.com/williamzujkowski/oklch-terminal-themes) | 742+ terminal color schemes in OKLCH with WCAG contrast analytics & live web picker | ![Stars](https://img.shields.io/github/stars/williamzujkowski/oklch-terminal-themes?style=flat&color=bd93f9) |
+| [**svg-terminal**](https://github.com/williamzujkowski/svg-terminal) | Generates *↑ that live terminal ↑* — 52 blocks, 813 WCAG-AAA themes, responsive 360px mobile, continuous vector borders | ![Stars](https://img.shields.io/github/stars/williamzujkowski/svg-terminal?style=flat&color=bd93f9) |
+| [**oklch-terminal-themes**](https://github.com/williamzujkowski/oklch-terminal-themes) | 908 terminal color schemes in OKLCH (813 WCAG-AAA) with contrast analytics & live web picker | ![Stars](https://img.shields.io/github/stars/williamzujkowski/oklch-terminal-themes?style=flat&color=bd93f9) |
 | [**standards**](https://github.com/williamzujkowski/standards) | Battle-tested LLM software development standards & [mcp-standards-server](https://github.com/williamzujkowski/mcp-standards-server) for NIST 800-53r5 | ![Stars](https://img.shields.io/github/stars/williamzujkowski/standards?style=flat&color=bd93f9) |
 
 > Also hacking on [**norrath-native**](https://github.com/williamzujkowski/norrath-native) (Linux EverQuest multiboxing via DXVK/Wine) and [**nomad-re**](https://github.com/williamzujkowski/nomad-re) (reverse engineering 1993 DOS games in Godot). Browse the rest at [github.com/williamzujkowski?tab=repositories](https://github.com/williamzujkowski?tab=repositories).

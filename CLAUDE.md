@@ -7,9 +7,9 @@ GitHub Profile README repository (`williamzujkowski/williamzujkowski`) — displ
 | Item | Value |
 |------|-------|
 | Outputs | `src/terminal.svg` (desktop animated), `src/terminal-static.svg` (desktop static), `src/terminal-mobile.svg` (mobile animated), `src/terminal-mobile-static.svg` (mobile static) |
-| Generator | [svg-terminal](https://github.com/williamzujkowski/svg-terminal) v1.3.1 |
+| Generator | [svg-terminal](https://github.com/williamzujkowski/svg-terminal) v1.5.0 |
 | Configs | `terminal.yml` (desktop, 1000×600), `terminal-mobile.yml` (mobile, 360×650) |
-| Features | Continuous vector stroke borders, 20 WCAG-AAA OKLCH themes, responsive `<picture>` embedding, `prefers-reduced-motion` fallbacks |
+| Features | Continuous vector stroke borders, 813 WCAG-AAA OKLCH themes (570 ANSI-legible rotation subset), 52 audited blocks, responsive `<picture>` embedding, `prefers-reduced-motion` fallbacks |
 | Updates | Every 6 hours via GitHub Actions (`.github/workflows/update-terminal-svg.yml`) |
 
 ## Repository Structure
@@ -45,14 +45,15 @@ npm run generate:mobile
 
 ## Blocks Used
 
-### Desktop (`terminal.yml`, 9 blocks)
+### Desktop (`terminal.yml`, 10 blocks)
 - `motd` (live weather for Harrisburg, PA)
 - `neofetch` (persona identity card)
 - `npm-install` (playful global install)
 - `build-badge` (live status indicators)
 - `github-stats` (live cached stats)
-- `github-languages` (top languages breakdown)
+- `github-languages` (byte-weighted top languages across user + orgs)
 - `jumping-jack` (multi-line stick figure animation)
+- `konami-code` (classic 8-bit cheat code easter egg)
 - `dad-joke` (signature daily rotating joke)
 - `goodbye` (clean exit)
 
@@ -61,7 +62,7 @@ npm run generate:mobile
 - `neofetch` (compact 360px persona)
 - `build-badge` (compact status)
 - `github-stats` (live cached stats)
-- `github-languages` (compact 10-char bar)
+- `github-languages` (byte-weighted compact 10-char bar across user + orgs)
 - `jumping-jack` (multi-line stick figure animation)
 - `dad-joke` (curated compact jokes)
 - `heartbeat` (animated pulsing heart)

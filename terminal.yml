@@ -4,7 +4,7 @@
 # live weather, the persona, a playful global install, a status card, live
 # GitHub stats + languages, a multi-line animation, the classic konami easter egg,
 # the signature dad joke, and a clean exit. Daily theme rotation across 570 WCAG-AAA
-# ansi-legible themes (813 total), crisp.
+# ansi-legible themes (865 total), crisp.
 #
 # Aspect ratio: a FIXED landscape viewport (1000×600, ≈5:3 — a real terminal
 # shape). `autoHeight` + `maxHeight: 600` caps the viewport, so the session
@@ -13,7 +13,7 @@
 # expands to the full content height (svg-terminal #129) — complete + accessible.
 # Refreshed every 6 hours by .github/workflows/update-terminal-svg.yml.
 
-theme: random  # daily rotation across 570 WCAG-AAA ansi-legible themes (813 total)
+theme: random  # daily rotation across 614 WCAG-AAA ansi-legible themes (865 total)
 
 window:
   width: 1000

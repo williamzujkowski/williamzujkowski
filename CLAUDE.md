@@ -9,7 +9,7 @@ GitHub Profile README repository (`williamzujkowski/williamzujkowski`) — displ
 | Outputs | `src/terminal.svg` (desktop animated), `src/terminal-static.svg` (desktop static), `src/terminal-mobile.svg` (mobile animated), `src/terminal-mobile-static.svg` (mobile static) |
 | Generator | [svg-terminal](https://github.com/williamzujkowski/svg-terminal) v1.5.0 |
 | Configs | `terminal.yml` (desktop, 1000×600), `terminal-mobile.yml` (mobile, 360×650) |
-| Features | Continuous vector stroke borders, 813 WCAG-AAA OKLCH themes (570 ANSI-legible rotation subset), 52 audited blocks, responsive `<picture>` embedding, `prefers-reduced-motion` fallbacks |
+| Features | Continuous vector stroke borders, 865 WCAG-AAA OKLCH themes (614 ANSI-legible rotation subset), 52 audited blocks, responsive `<picture>` embedding, `prefers-reduced-motion` fallbacks |
 | Updates | Every 6 hours via GitHub Actions (`.github/workflows/update-terminal-svg.yml`) |
 
 ## Repository Structure

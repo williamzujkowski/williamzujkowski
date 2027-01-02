@@ -4,7 +4,7 @@
 # compact prompt, and curated blocks that convey William's core identity.
 # Refreshed every 6 hours alongside terminal.yml.
 
-theme: random  # Synchronized daily rotation with desktop across 570 WCAG-AAA OKLCH themes (813 total)
+theme: random  # Synchronized daily rotation with desktop across 614 WCAG-AAA OKLCH themes (865 total)
 
 window:
   width: 360
